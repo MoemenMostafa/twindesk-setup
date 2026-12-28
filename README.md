@@ -11,7 +11,7 @@ Needs Google Chrome or Microsoft Edge (on Linux, Chrome's "Experimental Web Plat
 Chrome can't reach the switch on a Mac (macOS holds it as a keyboard), so a small menu-bar app does it:
 it sends the Mac's screens to the switch at start and whenever they change. Install it in Terminal:
 
-    curl -fsSL https://moemenmostafa.github.io/edge-km-setup/install.sh | sh
+    curl -fsSL https://moemenmostafa.github.io/twindesk-setup/install.sh | sh
 
 Or press **Right Ctrl + S** with the Mac active: the switch opens Terminal and types that command for you
 (without Enter). Sources: `helper/mac/`, built by GitHub Actions on `helper-v*` tags.
